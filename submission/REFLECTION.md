@@ -1,8 +1,8 @@
 # Reflection — Lab 19
 
-**Tên:** _<Họ Tên>_
-**Cohort:** _<A20-K1 / A20-K2 / ...>_
-**Path đã chạy:** _<lite | docker | both>_
+**Tên:** Trương Hầu Minh Kiệt
+**Cohort:** A20-168-2A202600502
+**Path đã chạy:** docker
 
 ---
 
